@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="TrafikOtopark">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/TrafikOtopark.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
